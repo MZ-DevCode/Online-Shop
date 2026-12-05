@@ -1,39 +1,50 @@
-# Online-Shop (Веб-приложение на Go)
+# Online-Shop (Go Web Application)
 
-Легковесное и многофункциональное веб-приложение интернет-магазина, написанное на чистом Go. Проект включает в себя систему аутентификации, каталог товаров, корзину, оформление заказа и интеграцию с Telegram-ботом.
+A lightweight and multifunctional e-commerce web application written in pure Go. The project includes an authentication system, product catalog, shopping cart, checkout process, and Telegram bot integration.
+
+---
+
+## Key Features
+* **Authentication:** Secure user registration, login, and profile management.
+* **Catalog & Products:** Browse and add products.
+* **Cart & Checkout:** Add items to the shopping cart and complete orders.
+* **Telegram Bot:** Built-in module for notifications and management via bot.
+* **Containerization:** Ready-to-use `Dockerfile` for quick deployment.
+
+## Tech Stack
+* **Backend:** Go
+* **Database:** SQLite
+* **Containers:** Docker
 
 ---
 
-## Основные возможности
-* **Аутентификация:** Безопасная регистрация, вход в систему и управление профилем пользователя.
-* **Каталог и товары:** Просмотр и добавление товаров.
-* **Корзина и оформление:** Добавление товаров в корзину и процесс чекаута.
-* **Telegram-бот:** Встроенный модуль для уведомлений и управления через бота. 
-* **Контейнеризация:** Готовый `Dockerfile` для быстрого деплоя.
+## Getting Started
 
-## Технологии
-* **Бэкенд:** Go 
-* **База данных:** SQLite
-* **Контейнеры:** Docker
+1. **Clone the repository**
+```bash
+git clone https://github.com/MZ-DevCode/Online-Shop.git
+cd Online-Shop
+```
 
----
-## Инструкция по запуску:
-
-1. Клонирование репозитория
-```
-  git clone https://github.com/MZ-DevCode/Online-Shop.git](https://github.com/MZ-DevCode/Online-Shop.git
-  cd Online-Shop
-```
-2. Загрузка зависимостей
-```
+2. **Install dependencies**
+```bash
 go mod tidy
 ```
-3. Компиляция проекта
-```
+
+3. **Build and run**
+
+* **Linux / macOS:**
+```bash
 go build -o shop ./cmd/main.go
+./shop
 ```
-4. Запуск
+
+* **Windows (PowerShell / CMD):**
+```powershell
+go build -o shop.exe ./cmd/main.go
+.\shop.exe
 ```
-./Shop
-```
-Откройте сайт по адресу http://localhost:8080
+
+4. **Open the application**
+Navigate to http://localhost:8080 in your browser.
+
